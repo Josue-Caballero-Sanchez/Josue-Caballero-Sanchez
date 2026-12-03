@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! I'm a full-stack web developer and IT specialist from Phoenix, Arizona. Through my education and professional experience, I've gained experience in software development, troubleshooting, and system administration.
+Hi there! I'm a full-stack software developer and IT specialist based in Phoenix, Arizona, with a Bachelor of Science in Computer Science. Through my education and professional experience, I've gained experience in full-stack development, managing IT infrastructure, and providing technical support.
 
 
 ## 🌐 Socials:
